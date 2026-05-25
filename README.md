@@ -7,7 +7,7 @@
 | Họ tên | Nguyễn Trọng Nam |
 | Mã sinh viên | 1771020495 |
 | Lớp | CNTT17-10 |
-| Link repository | [Điền link GitHub/GitLab repository vào đây] |
+| Link repository | https://github.com/NamSadBoy/lab-02-chat-vue |
 | Cách chạy project | `npm install` và `npm run dev` |
 
 ## Kết quả thực hiện
